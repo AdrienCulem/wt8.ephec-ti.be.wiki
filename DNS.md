@@ -1,26 +1,27 @@
 The DNS server is a classic ubuntu container, on which we installed a bind9 service
 The zone file is as such :
-`$TTL    604800
-@	IN	SOA	ns1.wt8.ephec-ti.be admin.wt8.ephec-ti.be (
-                  3       ; Serial
-             604800     ; Refresh
-              86400     ; Retry
-            2419200     ; Expire
-             604800 )   ; Negative Cache TTL
-;
-; name servers - NS records
-@	IN      NS      ns1.wt8.ephec-ti.be.
-	IN 	MX	10	wt8.ephec-ti.be.
+    $TTL    604800
+    @	IN	SOA	ns1.wt8.ephec-ti.be admin.wt8.ephec-ti.be (
+                      3       ; Serial
+                 604800     ; Refresh
+                 86400     ; Retry
+                2419200     ; Expire
+                 604800 )   ; Negative Cache TTL
+    ;
+    ; name servers - NS records
+    @	IN      NS      ns1.wt8.ephec-ti.be.
+    	IN 	MX	10	wt8.ephec-ti.be.
+    
+    
+    
+    ns1		IN      A	51.255.40.2   
+    b2b		IN      A	51.255.40.2
+    www		IN      A	51.255.40.2
+    @		IN	A	51.255.40.2
+    mail		IN	A	51.255.40.2
 
-
-
-ns1		IN      A	51.255.40.2   
-b2b		IN      A	51.255.40.2
-www		IN      A	51.255.40.2
-@		IN	A	51.255.40.2
-mail		IN	A	51.255.40.2
-`
 while the named.conf.local file is 
+
 `include "/etc/bind/zones.rfc1918";
 
 zone "wt8.ephec-ti.be"{
