@@ -4,9 +4,10 @@
 
 This is the current state of the project
 
-- Docker
-- FW
-- Web Servers
+- Docker : already preinstalled
+- FW : see configuration file.
+- Reverse Proxy
+- [Web Servers](https://github.com/AdrienCulem/wt8.ephec-ti.be/wiki/Web-Servers)
 - [DNS](https://github.com/AdrienCulem/wt8.ephec-ti.be/wiki/DNS)
 - [DB](https://github.com/AdrienCulem/wt8.ephec-ti.be/wiki/DB)
 - Mail Server
