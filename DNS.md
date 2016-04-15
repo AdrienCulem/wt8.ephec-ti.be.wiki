@@ -21,7 +21,7 @@ The zone file is as such :
     @		IN	A	51.255.40.2
     mail	IN	A	51.255.40.2
 
-    while the named.conf.local file is 
+while the named.conf.local file is 
     
     include "/etc/bind/zones.rfc1918";
     
