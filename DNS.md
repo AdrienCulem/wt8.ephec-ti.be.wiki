@@ -29,10 +29,15 @@ while the named.conf.local file is
     	type master;
          file "/etc/bind/db.wt8.ephec-ti.be";
     };
+ 
 
 
 To run the container, you need to only do this command :
+
 `docker run -ti -d --name ns1 -p 53:53 ubuntu`
+
 once it is done, install bind9
+
 `apt install bind9`
+
 and edit the zone files and named.conf.localfile
