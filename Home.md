@@ -9,3 +9,4 @@ This is the current state of the project
 - Web Servers
 - DNS
 - DB
+- Mail Server
