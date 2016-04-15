@@ -5,7 +5,7 @@ The zone file is as such :
                       3       ; Serial
                  604800     ; Refresh
                  86400     ; Retry
-                2419200     ; Expire
+                 2419200     ; Expire
                  604800 )   ; Negative Cache TTL
     ;
     ; name servers - NS records
