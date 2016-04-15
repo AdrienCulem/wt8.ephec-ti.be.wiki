@@ -3,7 +3,7 @@ The zone file is as such :
 
     $TTL    604800
     @	IN	SOA	ns1.wt8.ephec-ti.be admin.wt8.ephec-ti.be (
-                      3       ; Serial
+                 3       ; Serial
                  604800     ; Refresh
                  86400     ; Retry
                  2419200     ; Expire
@@ -19,17 +19,17 @@ The zone file is as such :
     b2b		IN      A	51.255.40.2
     www		IN      A	51.255.40.2
     @		IN	A	51.255.40.2
-    mail		IN	A	51.255.40.2
+    mail	IN	A	51.255.40.2
 
-while the named.conf.local file is 
+    while the named.conf.local file is 
+    
+    include "/etc/bind/zones.rfc1918";
+    
+    zone "wt8.ephec-ti.be"{
+    	type master;
+         file "/etc/bind/db.wt8.ephec-ti.be";
+    };
 
-`include "/etc/bind/zones.rfc1918";
-
-zone "wt8.ephec-ti.be"{
-	type master;
-	file "/etc/bind/db.wt8.ephec-ti.be";
-};
-`
 
 To run the container, you need to only do this command :
 `docker run -ti -d --name ns1 -p 53:53 ubuntu`
