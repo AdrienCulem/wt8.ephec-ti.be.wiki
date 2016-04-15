@@ -6,7 +6,7 @@ This is the current state of the project
 
 - Docker : already preinstalled
 - FW : see configuration file.
-- Reverse Proxy
+- [Reverse Proxy](https://github.com/AdrienCulem/wt8.ephec-ti.be/wiki/Reverse-Proxy)
 - [Web Servers](https://github.com/AdrienCulem/wt8.ephec-ti.be/wiki/Web-Servers)
 - [DNS](https://github.com/AdrienCulem/wt8.ephec-ti.be/wiki/DNS)
 - [DB](https://github.com/AdrienCulem/wt8.ephec-ti.be/wiki/DB)
