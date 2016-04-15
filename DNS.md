@@ -40,4 +40,10 @@ once it is done, install bind9
 
 `apt install bind9`
 
-and edit the zone files and named.conf.localfile
+and edit the zone files and named.conf.local
+
+finally, 
+
+`service bind9 reload`
+
+and it should works
