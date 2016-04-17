@@ -10,7 +10,7 @@ B2B web server
 
 Intranet web server
 
-`docker run -d -ti --name intranet -e "VIRTUAL_HOST=intranet.wt8.ephec-ti.be" -v /home/faust/intranet/docker-nginx/html:/usr/share/nginx/html nginx`
+`docker run -d -ti --name intranet --net=protected-network -e "VIRTUAL_HOST=intranet.wt8.ephec-ti.be" -v /home/faust/intranet/docker-nginx/html:/usr/share/nginx/html nginx`
 
 `-v`is used to create a share volume between the container and the main server, for ease of editing the web files.
 `-e "VIRTUAL_HOST=domaine` is used to create a hostname on the reverse proxy, to forward everything through the single port 80.
