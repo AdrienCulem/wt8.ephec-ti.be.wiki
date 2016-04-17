@@ -1,3 +1,10 @@
 We used [jwilder/nginx-proxy](https://github.com/jwilder/nginx-proxy) which is an automated reverse proxy, so we don't need to edit the proxy_pass every time.
 
+DMZ
+
 `docker run -d -p 80:80 -e DEFAULT_HOST=wt8.ephec-ti.be -v /var/run/docker.sock:/tmp/docker.sock:ro jwilder/nginx-proxy`
+
+protected network 
+
+`docker run -d -p 80:80 -e DEFAULT_HOST=wt8.ephec-ti.be --net=protected-network -v /var/run/docker.sock:/tmp/docker.sock:ro jwilder/nginx-proxy`
+
