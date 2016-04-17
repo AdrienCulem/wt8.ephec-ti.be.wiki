@@ -5,6 +5,7 @@ DMZ
 `docker run -d -p 80:80 --name rproxy-dmz -e DEFAULT_HOST=wt8.ephec-ti.be -v /var/run/docker.sock:/tmp/docker.sock:ro jwilder/nginx-proxy`
 
 protected network 
+!!! doesn't work because port 80 *2... You don't really need a rproxy anyway
 
 `docker run -d -p 80:80 --name rproxy-pnw -e DEFAULT_HOST=wt8.ephec-ti.be --net=protected-network -v /var/run/docker.sock:/tmp/docker.sock:ro jwilder/nginx-proxy`
 
