@@ -34,7 +34,7 @@ while the named.conf.local file is
 
 To run the container, you need to only do this command :
 
-`docker run -ti -d --name ns1 -p 53:53 ubuntu`
+`docker run -ti -d --name ns1 -p 53:53/tcp -p 53:53/udp ubuntu`
 
 once it is done, install bind9
 
