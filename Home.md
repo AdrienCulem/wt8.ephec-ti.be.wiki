@@ -11,4 +11,4 @@ This is the current state of the project
 - [DNS](https://github.com/AdrienCulem/wt8.ephec-ti.be/wiki/DNS)
 - [DB](https://github.com/AdrienCulem/wt8.ephec-ti.be/wiki/DB)
 - Mail Server
-- VoIP Server
+- VoIP Server(https://github.com/AdrienCulem/wt8.ephec-ti.be/wiki/VoIP-Server)
