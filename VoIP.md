@@ -1,4 +1,4 @@
-Numbers Plan : 
+Dial Plan : 
 
 11 (Workers phone) - Can call everyone except the director and can be called by everyone
 
