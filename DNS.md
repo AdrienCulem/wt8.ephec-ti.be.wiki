@@ -52,6 +52,7 @@ finally,
 and it should works
 
 For ns1 :
+
     $TTL    604800
     @	IN	SOA	ns1.wt8.ephec-ti.be admin.wt8.ephec-ti.be (
                  3       ; Serial
