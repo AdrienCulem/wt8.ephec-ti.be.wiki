@@ -3,6 +3,7 @@ The DNS server is a classic ubuntu container, on which we installed a bind9 serv
 For ns1
 The zone file is as such : 
 
+
     $TTL    604800
     @	IN	SOA	ns1.wt8.ephec-ti.be admin.wt8.ephec-ti.be (
                  3       ; Serial
