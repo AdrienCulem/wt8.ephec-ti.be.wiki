@@ -53,19 +53,21 @@ and it should works
 For ns1 :
 $TTL 86400
 
-@       IN      SOA     ns1.wt8.ephec-ti.be.      admin.wt8.ephec-ti.be. (
-                        2016060301	; serial number YYMMDDNN
-                        28800           ; Refresh
-                        7200            ; Retry
-                        864000          ; Expire
-                        86400           ; Min TTL
-			)
-
-                NS      ns1.wt8.ephec-ti.be. 
-                NS      ns2.wt8.ephec-ti.be. 
-
-                MX      10 mail.wt8.ephec-ti.be.
-
-  intranet        IN      A       172.17.0.3
-  ns1             IN      A       51.255.40.2
-  ns2             IN      A       172.17.0.4
+    $TTL    604800
+    @	IN	SOA	ns1.wt8.ephec-ti.be admin.wt8.ephec-ti.be (
+                 3       ; Serial
+                 604800     ; Refresh
+                 86400     ; Retry
+                 2419200     ; Expire
+                 604800 )   ; Negative Cache TTL
+    ;
+    ; name servers - NS records
+    @	IN      NS      ns1.wt8.ephec-ti.be.
+                NS      ns2.wt8.ephec-ti.be.
+    	IN 	MX	10	wt8.ephec-ti.be.
+    
+    
+    
+    ns1		IN      A	51.255.40.2   
+    ns2             IN      A       172.17.0.4
+    intranet        IN      A       172.17.0.3
