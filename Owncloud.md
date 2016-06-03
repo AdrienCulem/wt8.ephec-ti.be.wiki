@@ -6,7 +6,7 @@ Seul 443 fonctionne.
 Installation simple, car présence d'un Wizard. Demande uniquement de faire attention lors de la création d'une BDD et d'une table de users.
 
 Note : Il a fallu changer les droits d'accès aux directories liés à Owncloud. Script a utiliser pour ce faire : 
-    #!/bin/bash
+      #!/bin/bash
     ocpath='/var/www/owncloud'
     htuser='www-data'
     htgroup='www-data'
