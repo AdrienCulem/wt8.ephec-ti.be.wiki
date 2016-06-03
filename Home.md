@@ -8,7 +8,8 @@ This is the current state of the project
 - FW : see configuration file.
 - [Reverse Proxy](https://github.com/AdrienCulem/wt8.ephec-ti.be/wiki/Reverse-Proxy)
 - [Web Servers](https://github.com/AdrienCulem/wt8.ephec-ti.be/wiki/Web-Servers)
-- [DNS](https://github.com/AdrienCulem/wt8.ephec-ti.be/wiki/DNS)
+- [DNS Servers](https://github.com/AdrienCulem/wt8.ephec-ti.be/wiki/DNS)
 - [DB](https://github.com/AdrienCulem/wt8.ephec-ti.be/wiki/DB)
-- Mail Server
+- [Mail Server](https://github.com/AdrienCulem/wt8.ephec-ti.be/wiki/Mail)
 - [VoIP Server](https://github.com/AdrienCulem/wt8.ephec-ti.be/wiki/VoIP)
+- [File Sharing](https://github.com/AdrienCulem/wt8.ephec-ti.be/wiki/VoIP)
