@@ -4,7 +4,7 @@ To install Asterisk, you just need to pull the asterisk repository [here](https:
 
 Then modify the configuration files for your liking. Check the github for our configuration files.
 
-# Dial Plan : 
+# Dial Plan
 
     11 (Workers phone) - Can call everyone except the director and can be called by everyone
     22 (Secretary) - Can call and be called by everyone
