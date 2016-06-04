@@ -1,14 +1,15 @@
+#Installation 
 The differents web servers all run through a basic nginx container
 
-Main web server
+## Main web server
 
 `docker run -d -ti --name www -e "VIRTUAL_HOST=www.wt8.ephec-ti.be,wt8.ephec-ti.be" -v /home/faust/www/docker-nginx/html:/usr/share/nginx/html nginx`
 
-B2B web server
+## B2B web server
 
 `docker run -d -ti --name b2b -e "VIRTUAL_HOST=b2b.wt8.ephec-ti.be" -v /home/faust/b2b/docker-nginx/html:/usr/share/nginx/html nginx`
 
-Intranet web server
+## Intranet web server
 
 `docker run -d -ti --name intranet --net=protected-network -e "VIRTUAL_HOST=intranet.wt8.ephec-ti.be" -v /home/faust/intranet/docker-nginx/html:/usr/share/nginx/html nginx`
 
