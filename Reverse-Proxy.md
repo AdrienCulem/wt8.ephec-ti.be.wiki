@@ -1,4 +1,7 @@
+#Installation
 We used [jwilder/nginx-proxy](https://github.com/jwilder/nginx-proxy) which is an automated reverse proxy, so we don't need to edit the proxy_pass every time.
+
+It uses docker-gen which get notified of every change in a container (IP, etc) and modify the reverse-proxy in consequences
 
 DMZ
 
