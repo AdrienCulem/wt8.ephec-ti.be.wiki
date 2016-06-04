@@ -1,3 +1,4 @@
+#Installation
 The mail container is a classic ubuntu container, in which we installed Postfix and Dovecot;
 Postfix is the SMTP side of the mail service, while Dovecot is doing the POP3 access to the user.
 
