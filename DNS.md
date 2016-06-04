@@ -1,6 +1,7 @@
+#Installation 
 The DNS server is a classic ubuntu container, on which we installed a bind9 service
 
-For ns1
+## For ns1
 
 The zone file is as such : 
 
@@ -52,7 +53,7 @@ finally,
 
 and it should works
 
-For ns2 :
+## For ns2
 
     $TTL    604800
     @	IN	SOA	ns1.wt8.ephec-ti.be admin.wt8.ephec-ti.be (
