@@ -1,11 +1,13 @@
-Service Owncloud
+# Installation 
+owncloud Services
 
-Installé sur un Ubuntu standard, avec port 80 et 443 ouvert.
-Seul 443 fonctionne.
+Installed on a basic ubuntu container, You just need to expose port 80 and 443, only HTTPS will work by default.
 
-Installation simple, car présence d'un Wizard. Demande uniquement de faire attention lors de la création d'une BDD et d'une table de users.
+Easy installation, just download the tar or zip on their website `wget https://download.owncloud.org/community/owncloud-9.0.2.tar.bz2` and start the wizard.
 
-Note : Il a fallu changer les droits d'accès aux directories liés à Owncloud. Script a utiliser pour ce faire : 
+Don't forget to create a table before hand so that the wizard can have access to a user table and create users.
+
+Note : We had to change the right to access some file for Owncloud, so please use this script to do so :
 
     #!/bin/bash
     ocpath='/var/www/owncloud'
