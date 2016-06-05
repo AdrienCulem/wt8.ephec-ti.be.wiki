@@ -12,3 +12,8 @@ protected network
 
 `docker run -d -p 80:80 --name rproxy-pnw -e DEFAULT_HOST=wt8.ephec-ti.be --net=protected-network -v /var/run/docker.sock:/tmp/docker.sock:ro jwilder/nginx-proxy`
 
+# Ressources
+https://github.com/jwilder/nginx-proxy
+
+http://jasonwilder.com/blog/2014/03/25/automated-nginx-reverse-proxy-for-docker/
+
