@@ -11,3 +11,10 @@ To set up, you need to run an ubuntu countainer with these exposed ports :
 
 You then just need to install Postfix, and get the configuration file on github.
 Then install Dovecot and do the same.
+
+# Ressources 
+https://www.linode.com/docs/email/postfix/email-with-postfix-dovecot-and-mysql
+
+https://appbead.com/blog/how-to-setup-mail-server-on-debian-8-jessie-with-postfix-dovecot-2.html
+
+http://www.stefan-seelmann.de/wiki/mailserver-postfix-dovecot
