@@ -5,6 +5,8 @@ Installed on a basic ubuntu container, You just need to expose port 80 and 443, 
 
 Easy installation, just download the tar or zip on their website `wget https://download.owncloud.org/community/owncloud-9.0.2.tar.bz2` and start the wizard.
 
+Since Owncloud is running on Apache, it install a whole lot of PHP addon, and you also have to change a couple of configuration file in the /etc/apache/sites-enabled directory, please refere to the github config file to know what to modify.
+ 
 Don't forget to create a table before hand so that the wizard can have access to a user table and create users.
 
 Note : We had to change the right to access some file for Owncloud, so please use this script to do so :
