@@ -73,3 +73,8 @@ and it should works
     ns1		IN      A	51.255.40.2   
     ns2             IN      A       172.17.0.4
     intranet        IN      A       172.17.0.3
+
+# Ressources 
+
+https://www.digitalocean.com/community/tutorials/how-to-configure-bind-as-a-private-network-dns-server-on-ubuntu-14-04
+https://help.ubuntu.com/community/BIND9ServerHowto
