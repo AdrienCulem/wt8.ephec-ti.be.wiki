@@ -48,3 +48,6 @@ Note : We had to change the right to access some file for Owncloud, so please us
       chmod 0644 ${ocpath}/data/.htaccess
      chown ${rootuser}:${htgroup} ${ocpath}/data/.htaccess
     fi
+
+# Ressources
+https://doc.owncloud.org/server/7.0/admin_manual/installation/source_installation.html
