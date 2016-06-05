@@ -17,3 +17,8 @@ The differents web servers all run through a basic nginx container
 `-e "VIRTUAL_HOST=domaine` is used to create a hostname on the reverse proxy, to forward everything through the single port 80.
 
 You just have to edit the file in the created volume to edit the webpage now.
+
+# Ressources
+https://hub.docker.com/_/nginx/
+
+https://github.com/jwilder/nginx-proxy
