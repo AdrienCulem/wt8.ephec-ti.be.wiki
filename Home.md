@@ -12,4 +12,4 @@ This is the current state of the project
 - [DB](https://github.com/AdrienCulem/wt8.ephec-ti.be/wiki/DB)
 - [Mail Server](https://github.com/AdrienCulem/wt8.ephec-ti.be/wiki/Mail)
 - [VoIP Server](https://github.com/AdrienCulem/wt8.ephec-ti.be/wiki/VoIP)
-- [File Sharing](https://github.com/AdrienCulem/wt8.ephec-ti.be/wiki/VoIP)
+- [File Sharing](https://github.com/AdrienCulem/wt8.ephec-ti.be/wiki/Owncloud)
