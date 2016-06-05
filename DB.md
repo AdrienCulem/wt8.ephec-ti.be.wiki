@@ -4,3 +4,7 @@ The database is a simple mysql container exposing 3306. It is currently emply, t
 
 The command to run is this one :
 `docker run --name db -e MYSQL_ROOT_PASSWORD=pwd -d -ti -p 3306:3306 mysql`
+
+# Ressources 
+
+https://hub.docker.com/_/mysql/
